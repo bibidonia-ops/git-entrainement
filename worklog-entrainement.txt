@@ -1,0 +1,171 @@
+Normalement j'ajoute |tee -a ../worklog-entrainement.txt a la fin de chacune de mes commandes et j'aurais le resultat ici 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+fatal: unable to access 'https://github.com/bibidonia-ops/git-entrainement.git/': Could not resolve host: github.com
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+Already on 'main'
+Your branch is up to date with 'origin/main'.
+fatal: couldn't find remote ref mail
+Already up to date.
+fatal: unrecognized argument: --online
+* 8b7a1d2 protocol.md
+* f7f46c9 README.md
+* 8d8f177 Initial commit
+Merge made by the 'ort' strategy.
+ protocol.md | 1 +
+ 1 file changed, 1 insertion(+)
+*   bfdd836 merge branch brancheone
+|\  
+| * 8b7a1d2 protocol.md
+|/  
+* f7f46c9 README.md
+* 8d8f177 Initial commit
+Auto-merging protocol.md
+CONFLICT (content): Merge conflict in protocol.md
+Automatic merge failed; fix conflicts and then commit the result.
+error: switch `m' requires a value
+Vim: Warning: Output is not to a terminal
+[?1049h[>4;2m[?1h=[?2004h[?1004h[1;14r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[14;1H"~/Documents/DONIA/git-entrainement/.git/COMMIT_EDITMSG" 23L, 554B]11;?]10;?[1;1Hmerge branch brancheone
+
+# Conflicts:
+#[7Cprotocol.md
+#
+# It looks like you may be committing a merge.
+# If this is not correct, please run
+#[7Cgit update-ref -d MERGE_HEAD
+# and try again.
+
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.[1;1H[?25h[?4m[?25l[14;77H~@k[1;1H[14;77H   [2;1H[27m[23m[29m[m[H[2J[1;1Hmerge branch brancheone
+
+# Conflicts:
+#[7Cprotocol.md
+#
+# It looks like you may be committing a merge.
+# If this is not correct, please run
+#[7Cgit update-ref -d MERGE_HEAD
+# and try again.
+
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.[2;1H[?25h[?25l[14;77H~@k[2;1H[14;77H   [3;1H[?25h[?25l[14;77H~@k[3;1H[14;77H   [4;1H[?25h[?25l[14;77H~@k[4;1H[14;77H   [5;1H[?25h[?25l[14;77H~@k[5;1H[14;77H   [6;1H[?25h[?25l[14;77H~@k[6;1H[14;77H   [7;1H[?25h[?25l[14;77H~@k[7;1H[14;77H   [8;1H[?25h[?25l[14;77H~@k[8;1H[14;77H   [9;1H[?25h[?25l[14;77H~@k[9;1H[14;77H   [10;1H[?25h[?25l[14;77H~@k[10;1H[14;77H   [11;1H[?25h[?25l[14;77H~@k[11;1H[14;77H   [12;1H[?25h[?25l[14;77H~@k[12;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# On branch main[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# Your branch is ahead of 'origin/main' by 1 commit.[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#   (use "git push" to publish your local commits)[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# All conflicts fixed but you are still merging.[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# Changes to be committed:[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[7Cmodified:   protocol.md[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [12;1H[?25h[?25l[14;77H~@k[12;1H[14;77H   [11;1H[?25h[?25l[14;77H~@k[11;1H[14;77H   [10;1H[?25h[?25l[14;77H~@k[10;1H[14;77H   [9;1H[?25h[?25l[14;77H~@k[9;1H[14;77H   [8;1H[?25h[?25l[14;77H~@k[8;1H[14;77H   [7;1H[?25h[?25l[14;77H~@k[7;1H[14;77H   [6;1H[?25h[?25l[14;77H~@k[6;1H[14;77H   [5;1H[?25h[?25l[14;77H~@k[5;1H[14;77H   [4;1H[?25h[?25l[14;77H~@k[4;1H[14;77H   [3;1H[?25h[?25l[14;77H~@k[3;1H[14;77H   [2;1H[?25h[?25l[14;77H~@k[2;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H# and try again.[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H#[7Cgit update-ref -d MERGE_HEAD[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H# If this is not correct, please run[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H# It looks like you may be committing a merge.[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H#[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H#[7Cprotocol.md[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H# Conflicts:[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[1;13r[1;1H[L[1;14r[1;1Hmerge branch brancheone[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [1;1H[?25h[?25l[14;77H~@k[1;1H[14;77H   [2;1H[?25h[?25l[14;77H~@k[2;1H[14;77H   [3;1H[?25h[?25l[14;77H~@k[3;1H[14;77H   [4;1H[?25h[?25l[14;77H~@k[4;1H[14;77H   [5;1H[?25h[?25l[14;77H~@k[5;1H[14;77H   [6;1H[?25h[?25l[14;77H~@k[6;1H[14;77H   [7;1H[?25h[?25l[14;77H~@k[7;1H[14;77H   [8;1H[?25h[?25l[14;77H~@k[8;1H[14;77H   [9;1H[?25h[?25l[14;77H~@k[9;1H[14;77H   [10;1H[?25h[?25l[14;77H~@k[10;1H[14;77H   [11;1H[?25h[?25l[14;77H~@k[11;1H[14;77H   [12;1H[?25h[?25l[14;77H~@k[12;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# On branch main[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# Your branch is ahead of 'origin/main' by 1 commit.[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#   (use "git push" to publish your local commits)[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# All conflicts fixed but you are still merging.[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H# Changes to be committed:[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[7Cmodified:   protocol.md[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77H^M[13;1H[14;77H  [13;1H[?25h[?25l[14;77H^M[13;1H[14;77H  [13;1H[?25h[?25l[14;77H^M[13;1H[14;77H  [13;1H[?25h[?25l[14;77H~@k[13;1H[14;77H   [13;1H[?25h[?25l[14;77Hq[13;1H[?25h[?25l[14;78H~@k[13;1H[14;77H    [13;1H[?25h[?25l[14;77He[13;1H[14;77H [13;1H[?25h[?25l[14;77Hx[13;1H[14;77H [13;1H[14;77Hdl[13;1H[14;77H  [13;1H[13;1H[K[13;1H[?25h[?25l[14;77Ht[13;1H[?25h[?25l[14;78Hi[13;1H[14;77H  [13;1H[?25h[?25l[14;77He[13;1H[14;77H [13;1H[?25h[?25l[14;77Hx[13;1H[14;77H [13;1H[14;77Hdl[13;1H[14;77H  [13;1H[?25h[?25l[14;77Hi[13;1H[14;77H [13;1H
+[1m-- INSERT --[13;1H[?25h[?25l[mt[?25h[?25l[13;1H[K[13;1H[?25h[?25l[94m~                                                                                      [12;32H[?25h[?25l[m[13;1H[K[13;1H[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H[?25h[?25l[94m~                                                                                      [12;1H[?25h[?25l~                                                                                      [11;1H[?25h[?25l~                                                                                      [10;32H[?25h[?25l[m[10;31H[K[10;31H[?25h[?25l[10;30H[K[10;30H[?25h[?25l[10;29H[K[10;29H[?25h[?25l[10;28H[K[10;28H[?25h[9;27H[8;2H[9;27H[10;28H[9;27H[8;2H[7;28H[6;2H[5;28H[4;28H[3;17H[2;2H[1;28H[?25l[1;13r[1;1H[L[1;14r[1;1H# Please enter the commit message for your changes. Lines starting[1;28H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H# and try again.[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H#[7Cgit update-ref -d MERGE_HEAD[1;28H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H# If this is not correct, please run[1;28H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H# It looks like you may be committing a merge.[1;28H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H#[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H#[7Cprotocol.md[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H# Conflicts:[?25h[?25l[1;13r[1;1H[L[1;14r[1;1H[?25h[?25l[1;13r[1;1H[L[1;14r[1;1Hmerge branch brancheone[?25h
+[3;13H[4;20H
+#[6;28H[7;28H[8;28H[9;17H
+
+[12;28H[13;28H[?25l[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H# On branch main[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H# Your branch is ahead of 'origin/main' by 1 commit.[13;28H[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H#   (use "git push" to publish your local commits)[13;28H[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H# All conflicts fixed but you are still merging.[13;28H[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H#[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H# Changes to be committed:[?25h[?25l[1;13r[13;1H
+[1;14r[13;1H#[7Cmodified:   protoco[?25h[27m[23m[29m[m[H[2J[?25l[3;1H# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is ahead of 'origin/main' by 1 commit.
+#   (use "git push" to publish your local commits)
+#
+# All conflicts fixed but you are still merging.
+#
+# Changes to be committed:
+#[7Cmodified:   protoco
+[1m-- INSERT --[13;28H[?25h[m[14;1H[K[13;27H[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;28H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[14;78H^[[13;27H[14;78H  [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79H~@k[13;27H[14;78H    [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;26H[?25h[?25l[14;78H~@k[13;26H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H<20>[13;27H[14;78H    [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^M[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[14;78H^[[13;27H[14;78H  [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79H^M[13;27H[14;78H   [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79H@[13;27H[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79H`[13;27H[14;78H  [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79H^M[13;27H[14;78H   [13;27H[?25h[?25l[14;78Hq[13;27H[?25h[?25l[14;79Hw[13;27H
+[1mrecording @w[m[14;78H[K[13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H~@k[13;27H[14;78H   [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hw[13;27H[14;78H [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78H^[[13;27H[?25h[?25l[14;78H  [13;27H[?25h[?25l[14;78Hq[13;27H[14;1H[K[13;27H[?25h[?25l[14;78HZ[13;27H[?25h[?25l[14;79HZ[13;27H[?2004l[>4;m
+".git/COMMIT_EDITMSG"[14;78H[K[14;23H22L, 548B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[?25h[>4;m[main 8b56167] merge branch brancheone
+On branch main
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+On branch main
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+Everything up-to-date
+*   8b56167 merge branch brancheone
+|\  
+| * 48904ef docs: edit line 3 one branhceone
+* | 3b42d6e docs: edit line 3 one main
+* | bfdd836 merge branch brancheone
+|\| 
+| * 8b7a1d2 protocol.md
+|/  
+* f7f46c9 README.md
+* 8d8f177 Initial commit
+Auto-merging protocol.md
+CONFLICT (content): Merge conflict in protocol.md
+error: could not revert 48904ef... docs: edit line 3 one branhceone
+hint: After resolving the conflicts, mark them with
+hint: "git add/rm <pathspec>", then run
+hint: "git revert --continue".
+hint: You can instead skip this commit with "git revert --skip".
+hint: To abort and get back to the state before "git revert",
+hint: run "git revert --abort".
+hint: Disable this message with "git config set advice.mergeConflict false"
+[main a6ba2b9] Revert "docs: edit line 3 one branhceone"
+ 1 file changed, 4 insertions(+)
+Unstaged changes after reset:
+M	protocol.md
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   protocol.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+a6ba2b9 Revert "docs: edit line 3 one branhceone"
+8b56167 merge branch brancheone
+48904ef docs: edit line 3 one branhceone
+3b42d6e docs: edit line 3 one main
+bfdd836 merge branch brancheone
+8b7a1d2 protocol.md
+f7f46c9 README.md
+8d8f177 Initial commit
+ 1064  git revert --no-edit <48904ef> 2>&1 |tee -a ../worklog-entrainement.txt
+ 1065  git revert --no-edit <48904ef> 2<&1 |tee -a ../worklog-entrainement.txt
+ 1066  git revert --no-edit 48904ef 2>&1 |tee -a ../worklog-entrainement.txt
+ 1067  git log --oneline
+ 1068  git add protocol.md 2>&1 | tee -a ../worklog-entrainement.txt\n
+ 1069  git revert --continue --no-edit 2>&1 | tee -a ../worklog-entrainement.txt\n
+ 1070  git push 
+ 1071  git push 2>&1 |tee -a ../worklogo-entrainement.txt
+ 1072  git add
+ 1073  git add protocol.md
+ 1074  git commit -m " test erreur local"
+ 1075  git log --oneline
+ 1076  git reset HEAD~1 2>&1 |tee -a ../worklog-entrainement.txt
+ 1077  git status 2>&1 |tee -a ../worklog-entrainement.txt
+ 1078  git log --oneline 2>&1 |tee -a ../worklog-entrainement.txt 
+ 1079  git restore protocol.md 2>&1 |tee -a ../worklog-entrainement.txt
